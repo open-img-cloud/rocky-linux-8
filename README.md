@@ -21,9 +21,9 @@
 </p>
 
 Rocky Linux 8 cloud image (qcow2) for **OpenStack** and **Proxmox**: the official Rocky Linux
-GenericCloud image, binary-compatible with RHEL 8, verified, made ready for both clouds with the same rules
-as every [openimages.cloud](https://openimages.cloud) image, signed with Sigstore cosign and
-boot-tested on a real OpenStack before it is published.
+GenericCloud image, binary-compatible with RHEL 8, verified, made ready for both clouds with the
+same rules as every [openimages.cloud](https://openimages.cloud) image, signed with Sigstore cosign
+and boot-tested on a real OpenStack before it becomes the `latest/` version.
 
 ## At a glance
 
